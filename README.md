@@ -7,7 +7,7 @@
 </p>
 
 - 💚 Nationality: Brazilian
-- 🐱‍🏍 I am currently a programming student
+- 👨‍💻 I am currently a programming student
 - 🙌 Studying JavaScript
 - 😁 Pronouns: He/Him
 
@@ -23,8 +23,8 @@
 ### • **GitHub stats**
 
 <div align="center">
-  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Tcheus&show_icons=true&theme=dracula">
-  <img height="180" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tcheus&layout=compact&langs_count=7&theme=dracula">
+  <img height="180" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tcheus&theme=dracula">
+  <img height="180" alt="Top languages by repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tcheus&theme=dracula">
 </div>
 
 <br>
